@@ -1,0 +1,39 @@
+GCC compile check for all 24 experiments
+Experiment 01: PASS
+Experiment 02: PASS
+Experiment 03: PASS
+Experiment 04: PASS
+Experiment 05: PASS
+Experiment 06: PASS
+Experiment 07: PASS
+Experiment 08: PASS
+Experiment 09: PASS
+Experiment 10: PASS
+Experiment 11: PASS
+Experiment 12: PASS
+Experiment 13: PASS
+Experiment 14: PASS
+/mnt/data/C_Programming_24_Experiments_GitHub/Experiment_14.c: In function ‘main’:
+/mnt/data/C_Programming_24_Experiments_GitHub/Experiment_14.c:4:5: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+    4 |     for(int i=start;i<=end;i++) if(i%2==0) sum+=i; printf("Sum of even numbers = %lld\n",sum); return 0; }
+      |     ^~~
+/mnt/data/C_Programming_24_Experiments_GitHub/Experiment_14.c:4:52: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+    4 |     for(int i=start;i<=end;i++) if(i%2==0) sum+=i; printf("Sum of even numbers = %lld\n",sum); return 0; }
+      |                                                    ^~~~~~
+Experiment 15: PASS
+Experiment 16: PASS
+Experiment 17: PASS
+Experiment 18: PASS
+Experiment 19: PASS
+Experiment 20: PASS
+Experiment 21: PASS
+Experiment 22: PASS
+Experiment 23: PASS
+/mnt/data/C_Programming_24_Experiments_GitHub/Experiment_23.c: In function ‘main’:
+/mnt/data/C_Programming_24_Experiments_GitHub/Experiment_23.c:5:5: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+    5 |     for(int i=0;i<n;i++) sum+=*(p+i); printf("Sum = %lld\nAverage = %.2f\n",sum,(double)sum/n); return 0; }
+      |     ^~~
+/mnt/data/C_Programming_24_Experiments_GitHub/Experiment_23.c:5:39: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+    5 |     for(int i=0;i<n;i++) sum+=*(p+i); printf("Sum = %lld\nAverage = %.2f\n",sum,(double)sum/n); return 0; }
+      |                                       ^~~~~~
+Experiment 24: PASS
